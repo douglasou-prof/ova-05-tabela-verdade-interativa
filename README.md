@@ -1,7 +1,7 @@
 # Conversor Lógico de Tabela-Verdade (E, OU, NÃO)
 
 **OVA 05 — Algoritmos e Lógica de Programação**  
-Curso Técnico em Informática Integrado ao Ensino Médio — Instituto Federal do Paraná (IFPR)
+Cursos de Informática — Instituto Federal do Paraná (IFPR)
 
 [![Publicado na Vercel](https://img.shields.io/badge/Vercel-vers%C3%A3o%20publicada-000000?logo=vercel)](https://ova-05-tabela-verdade-interativa.vercel.app)
 [![Licença MIT](https://img.shields.io/badge/c%C3%B3digo-MIT-blue)](LICENSE)
@@ -17,7 +17,7 @@ ou no celular.
 
 - **Versão publicada:** https://ova-05-tabela-verdade-interativa.vercel.app
 - **Repositório:** https://github.com/douglasou-prof/ova-05-tabela-verdade-interativa
-- **Público-alvo:** Estudantes de 14 a 17 anos (Ensino Médio Técnico)
+- **Público-alvo:** Estudantes dos cursos de informática
 - **Dificuldade sugerida:** Introdutória
 - **Tempo estimado de atividade:** 15 a 25 minutos
 
@@ -96,7 +96,7 @@ O projeto é publicado na Vercel e vinculado a este repositório: cada `push` na
 - **Autor:** Douglas Barbosa Sousa — Docente EBTT, Instituto Federal do Paraná (IFPR) — Campus Assis Chateaubriand
 - **Ano de publicação:** 2026
 - **Categoria:** Produção Didático-Tecnológica / Objeto Virtual de Aprendizagem (OVA)
-- **Contexto:** RSC III — Resolução CONSUP/IFPR nº 63/2022, item 20-n
+- **Contexto:** Produção didático-tecnológica individual
 
 ## Licença
 
